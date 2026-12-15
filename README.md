@@ -4,7 +4,7 @@ Instructions for AI coding agents.
 
 | File | Scope |
 | --- | --- |
-| [general.md](general.md) | How the agent works with me: plans, questions, commits. Any project. |
+| [general.md](general.md) | How the agent works with me: plans, questions, commits, delegating to a local model. Any project. |
 | [general_coding.md](general_coding.md) | Language-neutral coding rules. |
 | [csharp.md](csharp.md) | C# / .NET rules. Builds on `general_coding.md`. |
 | [aspnetcore.md](aspnetcore.md) | ASP.NET Core web APIs. Builds on `csharp.md`. |
